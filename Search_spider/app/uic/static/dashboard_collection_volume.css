@@ -1,0 +1,101 @@
+#dashboardCollectionVolume {
+  --collection-line: #dce5ef;
+  --collection-muted: #51637b;
+  --collection-focus: #2858a0;
+  margin-top: 16px;
+  container-type: inline-size;
+}
+
+#dashboardCollectionVolume .collection-head,
+#dashboardCollectionVolume .collection-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#dashboardCollectionVolume .collection-head { justify-content: space-between; gap: 12px; }
+#dashboardCollectionVolume .collection-head :is(h3,p) { margin: 0; }
+#dashboardCollectionVolume .collection-head p { color: var(--collection-muted); }
+#dashboardCollectionVolume [data-notice]:empty { display: none; }
+#dashboardCollectionVolume [hidden] { display: none; }
+
+#dashboardCollectionVolume .collection-grid {
+  display: grid;
+  grid-template-columns: 86px repeat(6,minmax(0,1fr));
+  align-items: stretch;
+  gap: 8px;
+}
+
+#dashboardCollectionVolume .collection-column-head { color: var(--collection-muted); font-size: 12px; align-items: end; padding: 0 4px 8px; }
+#dashboardCollectionVolume .collection-column-head b { display: block; color: #192b41; font-size: 13px; }
+#dashboardCollectionVolume .collection-day { border-top: 1px solid var(--collection-line); padding: 8px 4px; }
+#dashboardCollectionVolume .collection-date { align-self: center; white-space: nowrap; }
+#dashboardCollectionVolume .collection-date small { color: var(--collection-muted); margin-inline-start: 5px; }
+#dashboardCollectionVolume .zero { --tone: #345fa5; --tint: #edf4ff; }
+#dashboardCollectionVolume .normal { --tone: #287a62; --tint: #eef8f4; }
+#dashboardCollectionVolume .elevated { --tone: #8b5914; --tint: #fff7e5; }
+#dashboardCollectionVolume .watch { --tone: #a14918; --tint: #fff2e9; }
+#dashboardCollectionVolume .abnormal { --tone: #ae3046; --tint: #fff0f3; }
+#dashboardCollectionVolume .unknown { --tone: #51637b; --tint: #f1f4f8; }
+
+#dashboardCollectionVolume .collection-cell {
+  min-width: 0;
+  text-align: start;
+  background: var(--tint);
+  color: var(--tone);
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font: inherit;
+  cursor: pointer;
+}
+
+#dashboardCollectionVolume .collection-cell:disabled { cursor: default; }
+#dashboardCollectionVolume .collection-cell:hover:not(:disabled),
+#dashboardCollectionVolume .collection-cell[aria-pressed="true"] { border-color: var(--tone); }
+#dashboardCollectionVolume button[data-range][aria-pressed="true"] { color: var(--collection-focus); border-color: #91aed4; background: #eef5ff; }
+#dashboardCollectionVolume :is(button, summary, .collection-scroll):focus-visible { outline: 2px solid var(--collection-focus); outline-offset: 2px; }
+#dashboardCollectionVolume .collection-cell strong { display: block; font-size: 17px; line-height: 1.2; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+#dashboardCollectionVolume .collection-mobile-label { display: none; }
+#dashboardCollectionVolume .collection-track { display: block; height: 4px; margin-top: 6px; border-radius: 2px; background: #192b4116; }
+#dashboardCollectionVolume .collection-track i { display: block; height: 100%; border-radius: inherit; background: var(--tone); }
+#dashboardCollectionVolume .collection-scale { margin: 6px 4px 0; color: var(--collection-muted); font-size: 12px; }
+
+#dashboardCollectionVolume [data-inspection] { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--collection-line); }
+#dashboardCollectionVolume .collection-scroll { max-height: min(360px,50vh); overflow: auto; margin-top: 12px; border: 1px solid var(--collection-line); border-radius: 6px; }
+#dashboardCollectionVolume .collection-record-grid { display: grid; grid-template-columns: 82px minmax(0,1fr) 100px 140px; align-items: center; gap: 12px; }
+#dashboardCollectionVolume .collection-record-head { position: sticky; top: 0; z-index: 1; background: #f4f7fa; color: var(--collection-muted); padding: 8px 16px 8px 28px; }
+#dashboardCollectionVolume details { border-top: 1px solid var(--collection-line); }
+#dashboardCollectionVolume summary { display: flex; align-items: center; gap: 8px; padding: 10px 16px; cursor: pointer; list-style: none; }
+#dashboardCollectionVolume summary::-webkit-details-marker { display: none; }
+#dashboardCollectionVolume summary::before { content: "▸"; color: var(--collection-muted); }
+#dashboardCollectionVolume details[open] summary::before { content: "▾"; }
+#dashboardCollectionVolume summary .collection-record-grid { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+#dashboardCollectionVolume summary strong { color: var(--tone); }
+#dashboardCollectionVolume .collection-missing-reason { display: block; color: var(--collection-muted); }
+#dashboardCollectionVolume .collection-record-body { padding: 10px 12px; margin: 0 12px 12px 28px; background: #f4f7fa; overflow-wrap: anywhere; }
+#dashboardCollectionVolume .collection-record-body code { display: block; margin-block: 4px; white-space: pre-wrap; }
+#dashboardCollectionVolume .collection-record-body p { margin: 6px 0 0; }
+#dashboardCollectionVolume .collection-empty { padding: 12px; margin: 0; }
+#dashboardCollectionVolume .collection-pagination { justify-content: flex-end; margin-top: 12px; }
+#dashboardCollectionVolume .collection-pagination:empty { display: none; }
+#dashboardCollectionVolume .collection-page-label { color: var(--collection-muted); margin-inline-end: auto; }
+
+#dashboardCollectionVolume [data-inspection]:not(.show-reason) .collection-reason { display: none; }
+#dashboardCollectionVolume .show-reason .collection-record-grid {
+  grid-template-columns: 82px minmax(0,1fr) minmax(108px,.65fr) 100px 140px;
+}
+
+@container (max-width: 720px) {
+  #dashboardCollectionVolume .collection-column-head,
+  #dashboardCollectionVolume .collection-record-head { display: none; }
+  #dashboardCollectionVolume .collection-day { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4px; }
+  #dashboardCollectionVolume .collection-date { grid-column: 1 / -1; }
+  #dashboardCollectionVolume .collection-cell { padding: 5px; }
+  #dashboardCollectionVolume .collection-mobile-label { display: block; font-size: 12px; }
+  #dashboardCollectionVolume .show-reason summary .collection-record-grid { grid-template-columns: 1fr 1fr; }
+  #dashboardCollectionVolume .show-reason .collection-reason { grid-column: 1 / -1; font-weight: 600; }
+  #dashboardCollectionVolume .show-reason .collection-reason::before { content: "原因　"; color: var(--collection-muted); }
+  #dashboardCollectionVolume summary .collection-record-grid { grid-template-columns: 48px minmax(0,1fr); gap: 4px 8px; }
+}

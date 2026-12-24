@@ -1,0 +1,1267 @@
+{
+  "schema_version": "uic-machine-effects/2",
+  "status": "local-frozen-not-deployed",
+  "tables": {
+    "uic_survey_queries": [
+      {
+        "name": "survey_query_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 1,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "org_name",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "platform",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "query",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "text"
+      },
+      {
+        "name": "source_type",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "source_code",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "enabled",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "generated_from",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "created_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "updated_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "source_query_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "source_query_label",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(480)"
+      },
+      {
+        "name": "source_sort_order",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "query_identity_key",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "char(64)"
+      }
+    ],
+    "uic_survey_keywords": [
+      {
+        "name": "survey_keyword_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 1,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "org_name",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "field_type",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "keyword",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "text"
+      },
+      {
+        "name": "normalized_value",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "source_code",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "enabled",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "association_count",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "manual_enabled",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "latest_link_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "created_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "updated_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "source_org_keyword_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      }
+    ],
+    "uic_survey_keyword_query_links": [
+      {
+        "name": "link_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 1,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "survey_keyword_id",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "survey_query_id",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "keyword_value",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "text"
+      },
+      {
+        "name": "source_code",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      }
+    ],
+    "uic_survey_query_field_refs": [
+      {
+        "name": "survey_query_id",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 1,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "platform_field_id",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 2,
+        "mariadb_type": "bigint(20)"
+      }
+    ],
+    "uic_survey_generation_sources": [
+      {
+        "name": "survey_keyword_id",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 1,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "candidate_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 2,
+        "mariadb_type": "char(64)"
+      },
+      {
+        "name": "sources_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      }
+    ],
+    "uic_keyword_configs": [
+      {
+        "name": "keyword_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 1,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "org_name",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "keyword_type",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "keyword",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(480)"
+      },
+      {
+        "name": "enabled",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "created_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "source_code",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "source_org_keyword_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "source_keyword_bucket",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "module_code",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "legacy_type",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "classification_status",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "keyword_kind",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "keyword_group_id",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "prefix_text",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(480)"
+      },
+      {
+        "name": "core_text",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(400)"
+      },
+      {
+        "name": "suffix_text",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(480)"
+      },
+      {
+        "name": "deleted_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "deleted_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "delete_snapshot_json",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "keyword_identity_key",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "char(64)"
+      }
+    ],
+    "uic_keyword_groups": [
+      {
+        "name": "keyword_group_id",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 1,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "module_code",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "keyword_kind",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "core_text",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(400)"
+      },
+      {
+        "name": "normalized_core",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "prefixes_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "suffixes_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "source_code",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "created_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "updated_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "row_version",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      }
+    ],
+    "uic_module_keyword_resources": [
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 1,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "module_slot",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 2,
+        "mariadb_type": "varchar(128)"
+      },
+      {
+        "name": "origin_kind",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 3,
+        "mariadb_type": "varchar(128)"
+      },
+      {
+        "name": "origin_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 4,
+        "mariadb_type": "varchar(128)"
+      },
+      {
+        "name": "core_text",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "source_code",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(128)"
+      },
+      {
+        "name": "active_word_hash",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(128)"
+      },
+      {
+        "name": "deleted",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "int(11)"
+      },
+      {
+        "name": "row_version",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "int(11)"
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      }
+    ],
+    "uic_module_keyword_bindings": [
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 1,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "module_slot",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 2,
+        "mariadb_type": "varchar(128)"
+      },
+      {
+        "name": "keyword_key",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 3,
+        "mariadb_type": "varchar(128)"
+      },
+      {
+        "name": "current_word_hash",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(128)"
+      }
+    ],
+    "uic_institution_imported_statements": [
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 1,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "statement_key",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 2,
+        "mariadb_type": "char(64)"
+      },
+      {
+        "name": "platform",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(128)"
+      },
+      {
+        "name": "platform_label",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(128)"
+      },
+      {
+        "name": "query_text",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "core_parts_json",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "description",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "created_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "deleted_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      }
+    ],
+    "uic_institution_media": [
+      {
+        "name": "media_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 1,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "media_kind",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "original_name",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "content_type",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "byte_size",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "storage_key",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "source",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "created_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "deleted_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "deleted_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      }
+    ],
+    "uic_scheduled_tasks": [
+      {
+        "name": "schedule_id",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 1,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "uic_schedule_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "name",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "module_code",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "module_codes_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "lifecycle_stage",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "timing_ready",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "content_ready",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "owner_user_id",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "primary_owner_user_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "owner_snapshot_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "content_snapshot_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "reference_snapshot_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "selection_policy_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "max_runs",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "executed_runs",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "run_generation",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "run_limit_exhausted",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "schedule_kind",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "interval_minutes",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "cron_expression",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "timezone",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "first_start_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "enabled",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "paused_reason_code",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "paused_reason_detail",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "next_run_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "last_run_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "lease_owner",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "lease_until",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "row_version",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "promoted_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "deleted_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "deleted_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "delete_snapshot_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "longtext"
+      },
+      {
+        "name": "archived_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "archived_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      }
+    ],
+    "uic_institution_core_keywords": [
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 1,
+        "mariadb_type": "varchar(191)"
+      },
+      {
+        "name": "core_key",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 2,
+        "mariadb_type": "char(64)"
+      },
+      {
+        "name": "core_text",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "text"
+      },
+      {
+        "name": "source_code",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "binding_key",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(64)"
+      },
+      {
+        "name": "deleted",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "row_version",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "created_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "updated_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0,
+        "mariadb_type": "bigint(20)"
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0,
+        "mariadb_type": "varchar(40)"
+      }
+    ]
+  },
+  "schema_digest": "f55552058fbe778059412626a1ed29759bea76a8940afaaf3abbb041023b3b4a",
+  "projections": {
+    "media_tombstone": [
+      "media_id",
+      "institution_id",
+      "media_kind",
+      "deleted_at",
+      "deleted_by",
+      "content_type",
+      "byte_size",
+      "created_at"
+    ],
+    "file_unlink": [
+      "exists",
+      "content_sha256",
+      "size_bytes",
+      "content_type"
+    ],
+    "schedule_dependency": [
+      "dependency_revision",
+      "affected"
+    ]
+  },
+  "backend": "mariadb",
+  "generated": {
+    "uic_survey_queries": {
+      "query_identity_key": {
+        "expression": "SHA2(CONCAT(CHAR_LENGTH(`institution_id`), ':', `institution_id`, '|', CHAR_LENGTH(`platform`), ':', `platform`, '|', CHAR_LENGTH(`query`), ':', `query`), 256)",
+        "writable": false
+      }
+    },
+    "uic_keyword_configs": {
+      "keyword_identity_key": {
+        "expression": "IF(`deleted_at` IS NULL,SHA2(CONCAT(LENGTH(COALESCE(`institution_id`,CONCAT('legacy:',`org_name`))), ':', COALESCE(`institution_id`,CONCAT('legacy:',`org_name`)), '|', LENGTH(COALESCE(`module_code`,'<NULL>')), ':', COALESCE(`module_code`,'<NULL>'), '|', LENGTH(`keyword_kind`), ':', `keyword_kind`, '|', LENGTH(`keyword`), ':', `keyword`), 256),NULL)",
+        "writable": false
+      }
+    }
+  }
+}

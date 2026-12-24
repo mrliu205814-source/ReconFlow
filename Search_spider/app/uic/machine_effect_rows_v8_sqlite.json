@@ -1,0 +1,1070 @@
+{
+  "schema_version": "uic-machine-effects/2",
+  "status": "local-frozen-not-deployed",
+  "tables": {
+    "uic_survey_queries": [
+      {
+        "name": "survey_query_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 1
+      },
+      {
+        "name": "org_name",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "platform",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "query",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source_type",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source_code",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "enabled",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "generated_from",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "updated_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source_query_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source_query_label",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source_sort_order",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      }
+    ],
+    "uic_survey_keywords": [
+      {
+        "name": "survey_keyword_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 1
+      },
+      {
+        "name": "org_name",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "field_type",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "keyword",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "normalized_value",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source_code",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "enabled",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "association_count",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "manual_enabled",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "latest_link_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "updated_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source_org_keyword_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      }
+    ],
+    "uic_survey_keyword_query_links": [
+      {
+        "name": "link_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 1
+      },
+      {
+        "name": "survey_keyword_id",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "survey_query_id",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "keyword_value",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source_code",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      }
+    ],
+    "uic_survey_query_field_refs": [
+      {
+        "name": "survey_query_id",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 1
+      },
+      {
+        "name": "platform_field_id",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 2
+      }
+    ],
+    "uic_survey_generation_sources": [
+      {
+        "name": "survey_keyword_id",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 1
+      },
+      {
+        "name": "candidate_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 2
+      },
+      {
+        "name": "sources_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      }
+    ],
+    "uic_keyword_configs": [
+      {
+        "name": "keyword_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 1
+      },
+      {
+        "name": "org_name",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "keyword_type",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "keyword",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "enabled",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source_code",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source_org_keyword_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source_keyword_bucket",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "module_code",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "legacy_type",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "classification_status",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "keyword_kind",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "keyword_group_id",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "prefix_text",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "core_text",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "suffix_text",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "deleted_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "deleted_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "delete_snapshot_json",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      }
+    ],
+    "uic_keyword_groups": [
+      {
+        "name": "keyword_group_id",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 1
+      },
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "module_code",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "keyword_kind",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "core_text",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "normalized_core",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "prefixes_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "suffixes_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source_code",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "updated_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "row_version",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      }
+    ],
+    "uic_module_keyword_resources": [
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 1
+      },
+      {
+        "name": "module_slot",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 2
+      },
+      {
+        "name": "origin_kind",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 3
+      },
+      {
+        "name": "origin_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 4
+      },
+      {
+        "name": "core_text",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source_code",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "active_word_hash",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "deleted",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "row_version",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      }
+    ],
+    "uic_module_keyword_bindings": [
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 1
+      },
+      {
+        "name": "module_slot",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 2
+      },
+      {
+        "name": "keyword_key",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 3
+      },
+      {
+        "name": "current_word_hash",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      }
+    ],
+    "uic_institution_imported_statements": [
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 1
+      },
+      {
+        "name": "statement_key",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 2
+      },
+      {
+        "name": "platform",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "platform_label",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "query_text",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "core_parts_json",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "description",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "deleted_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      }
+    ],
+    "uic_institution_media": [
+      {
+        "name": "media_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 1
+      },
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "media_kind",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "original_name",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "content_type",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "byte_size",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "storage_key",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "deleted_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "deleted_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      }
+    ],
+    "uic_scheduled_tasks": [
+      {
+        "name": "schedule_id",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 1
+      },
+      {
+        "name": "uic_schedule_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "name",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "module_code",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "module_codes_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "lifecycle_stage",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "timing_ready",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "content_ready",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "owner_user_id",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "primary_owner_user_id",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "owner_snapshot_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "content_snapshot_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "reference_snapshot_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "selection_policy_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "max_runs",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "executed_runs",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "run_generation",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "run_limit_exhausted",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "schedule_kind",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "interval_minutes",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "cron_expression",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "timezone",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "first_start_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "enabled",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "paused_reason_code",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "paused_reason_detail",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "next_run_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "last_run_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "lease_owner",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "lease_until",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "row_version",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "promoted_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "deleted_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "deleted_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "delete_snapshot_json",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "archived_at",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "archived_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      }
+    ],
+    "uic_institution_core_keywords": [
+      {
+        "name": "institution_id",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 1
+      },
+      {
+        "name": "core_key",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 2
+      },
+      {
+        "name": "core_text",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "source_code",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "binding_key",
+        "sqlite_type": "TEXT",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "deleted",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "row_version",
+        "sqlite_type": "INTEGER",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "updated_by",
+        "sqlite_type": "INTEGER",
+        "nullable": true,
+        "primary_key_order": 0
+      },
+      {
+        "name": "created_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      },
+      {
+        "name": "updated_at",
+        "sqlite_type": "TEXT",
+        "nullable": false,
+        "primary_key_order": 0
+      }
+    ]
+  },
+  "schema_digest": "7d04a5063f099315029ca099a3c0589502b13d5e9db02e7d7c44b0c81e4593ee",
+  "projections": {
+    "media_tombstone": [
+      "media_id",
+      "institution_id",
+      "media_kind",
+      "deleted_at",
+      "deleted_by",
+      "content_type",
+      "byte_size",
+      "created_at"
+    ],
+    "file_unlink": [
+      "exists",
+      "content_sha256",
+      "size_bytes",
+      "content_type"
+    ],
+    "schedule_dependency": [
+      "dependency_revision",
+      "affected"
+    ]
+  },
+  "backend": "sqlite"
+}

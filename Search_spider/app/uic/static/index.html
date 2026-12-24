@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>ReconFlow 机构与任务管理 · 本地演示</title>
+  <link rel="stylesheet" href="/uic/assets/uic.css?v=5fc7624ac5fe">
+  <link rel="stylesheet" href="/uic/assets/task_center.css?v=34705c47a22d">
+  <link rel="stylesheet" href="/uic/assets/task_statistics.css?v=33cdb6955c95">
+  <link rel="stylesheet" href="/uic/assets/layout_dialog.css?v=9d778a18fc44">
+  <link rel="stylesheet" href="/uic/assets/layout.css?v=6b654a0d5604">
+  <link rel="stylesheet" href="/uic/assets/layout_switch.css?v=d0ea0078506c">
+  <link rel="stylesheet" href="/uic/assets/dashboard_calendar.css?v=d9f336613f94">
+  <link rel="stylesheet" href="/uic/assets/dashboard_cursor_progress.css?v=c9d25c31d15d">
+  <link rel="stylesheet" href="/uic/assets/dashboard_collection_volume.css?v=78fa4ac6292c">
+  <link rel="stylesheet" href="/uic/assets/profile_sync.css?v=48302a044c70">
+  <link rel="stylesheet" href="/uic/assets/business_archives.css?v=39411fbc6f5b">
+  <link rel="stylesheet" href="/uic/assets/alerts.css?v=a9aa3f703936">
+  <link rel="stylesheet" href="/uic/assets/api_documents.css?v=bd336a213007">
+</head>
+<body>
+  <div id="app"><div class="boot"><span class="spinner"></span><span>ReconFlow 正在加载…</span></div></div>
+  <div id="toast" class="toast" aria-live="polite"></div>
+  <script src="/uic/assets/survey_query_wizard.js?v=e7424192b024"></script>
+  <script src="/uic/assets/survey_batch_editor.js?v=509ddd9b4e3c"></script>
+  <script src="/uic/assets/layout_switch.js?v=ff0791986ec4"></script>
+  <script src="/uic/assets/layout_dialog.js?v=1207b53a327b"></script>
+  <script src="/uic/assets/shared_configuration_editor.js?v=5656dded7a3c"></script>
+  <script src="/uic/assets/task_picker.js?v=847451068ea3"></script>
+  <script src="/uic/assets/task_rows.js?v=e68656b7ffd1"></script>
+  <script src="/uic/assets/scheduled_task_detail.js?v=f49ba677f459"></script>
+  <script src="/uic/assets/config_pagination.js?v=029e28faf132"></script>
+  <script src="/uic/assets/task_record_summary.js?v=113b7c0b8b19"></script>
+  <script src="/uic/assets/task_center.js?v=f9e29595c42c"></script>
+  <script src="/uic/assets/task_statistics.js?v=5aa25118b9b8"></script>
+  <script src="/uic/assets/task_center_refresh.js?v=6490b817d70b"></script>
+  <script src="/uic/assets/task_module_context.js?v=89bf0ee72398"></script>
+  <script src="/uic/assets/schedule_frequency.js?v=e38c05811614"></script>
+  <script src="/uic/assets/selected_configuration_list.js?v=36ded1163b9c"></script>
+  <script src="/uic/assets/institution_search.js?v=e9d31707ebfd"></script>
+  <script src="/uic/assets/institution_list_filters.js?v=a9f02fff142a"></script>
+  <script src="/uic/assets/task_configuration_authoring.js?v=cb0bd5e65314"></script>
+  <script src="/uic/assets/configuration_library.js?v=e810133e22f7"></script>
+  <script src="/uic/assets/task_layout_state.js?v=b66d2499a6ce"></script>
+  <script src="/uic/assets/task_execution_preview.js?v=69979b81f6c4"></script>
+  <script src="/uic/assets/module_keywords.js?v=ebaffecc8fe9"></script>
+  <script src="/uic/assets/task_page.js?v=db6899ed8798"></script>
+  <script src="/uic/assets/data_packages.js?v=d4616f9e8075"></script>
+  <script src="/uic/assets/service_definition_lists.js?v=6aa6f17ed7d9"></script>
+  <script src="/uic/assets/institution_lists.js?v=97288b45fd22"></script>
+  <script src="/uic/assets/service_definitions.js?v=c0b4c4223c5d"></script>
+  <script src="/uic/assets/institution_service_records.js?v=f407ef3f2842"></script>
+  <script src="/uic/assets/institution_creation_wizard.js?v=fe5051088276"></script>
+<script src="/uic/assets/institution_transfer.js?v=6e00f046333d"></script>
+  <script src="/uic/assets/institution_config.js?v=936058376650"></script>
+  <script src="/uic/assets/profile_sync.js?v=b863e8571b09"></script>
+  <script src="/uic/assets/syntax_rules.js?v=fe40f586a263"></script>
+  <script src="/uic/assets/institution_reminders.js?v=06dda7c1dc30"></script>
+  <script src="/uic/assets/institution_skills.js?v=b0e36a0b92b2"></script>
+  <script src="/uic/assets/institution_app_review.js?v=f418a6720d67"></script>
+  <script src="/uic/assets/institution_review_materials.js?v=ae3da1d5abcd"></script>
+  <script src="/uic/assets/institution_schedules.js?v=eec252624d80"></script>
+  <script src="/uic/assets/observability.js?v=9e3f96b85cab"></script>
+  <script src="/uic/assets/institution_ops.js?v=77426c094576"></script>
+  <script src="/uic/assets/institution_media.js?v=db9f208bb3d5"></script>
+  <script src="/uic/assets/user_form.js?v=ce5afe5f3892"></script>
+  <script src="/uic/assets/user_center.js?v=becbc4643cde"></script>
+  <script src="/uic/assets/uic_runtime.js?v=60d7ab10966c"></script>
+  <script src="/uic/assets/dashboard_calendar.js?v=8a86fd50ff15"></script>
+  <script src="/uic/assets/dashboard_chart_data.js?v=947ea4ce51d6"></script>
+  <script src="/uic/assets/dashboard_chart_groups.js?v=c496ba254832"></script>
+  <script src="/uic/assets/dashboard_cursor_progress.js?v=2d0634052dbf"></script>
+  <script src="/uic/assets/dashboard_collection_volume.js?v=376d65087aa6"></script>
+  <script src="/uic/assets/ops_batch_review.js?v=9360f0cee99b"></script>
+  <script src="/uic/assets/ops_review_editor.js?v=a74e23401921"></script>
+  <script src="/uic/assets/performance_telemetry.js?v=803afe8a4bd0"></script>
+  <script src="/uic/assets/business_archives.js?v=5022c655563e"></script>
+  <script src="/uic/assets/alerts.js?v=29327dc0e22f"></script>
+  <script src="/uic/assets/api_documents.js?v=bc3dde266028"></script>
+<script src="/uic/assets/uic.js?v=a6a4304e9c7a"></script>
+  <script src="/uic/assets/layout_bridge.js?v=83dccdbb1b46"></script>
+</body>
+</html>

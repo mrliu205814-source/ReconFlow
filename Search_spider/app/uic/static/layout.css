@@ -1,0 +1,48 @@
+/* New list-first center layouts; the original theme remains in uic.css. */
+.institution-list-panel { container-type: inline-size; }
+.institution-list-filters { display: grid; grid-template-columns: minmax(160px, 1fr) 112px 144px 168px 168px; gap: 12px; align-items: end; }
+.institution-list-filters > label, .institution-frequency-filter > label, .institution-frequency-details label { display: grid; gap: 6px; min-width: 0; }
+.institution-list-filters .input, .institution-list-filters .select { width: 100%; min-width: 0; }
+.institution-frequency-filter { position: relative; display: grid; gap: 6px; min-width: 0; }
+.institution-frequency-details { position: absolute; z-index: 5; top: calc(100% + 8px); right: 0; width: min(360px, calc(100vw - 64px)); padding: 16px; background: var(--panel, #fff); border: 1px solid var(--border, #d6dfed); border-radius: 8px; box-shadow: 0 8px 24px #17233b22; display: grid; gap: 12px; }
+.institution-frequency-details[hidden], .institution-frequency-details [hidden] { display: none !important; }
+.institution-frequency-inputs { display: grid; grid-template-columns: minmax(0, 1fr) 100px; gap: 12px; }
+.institution-list-filters > label:first-child { min-width: 0; }
+@container (max-width: 840px) { .institution-list-filters { grid-template-columns: repeat(2,minmax(0,1fr)); } .institution-list-filters > label:first-child { grid-column: 1 / -1; } }
+@container (max-width: 420px) { .institution-list-filters { grid-template-columns: minmax(0,1fr); } }
+.institution-list-scroll { max-height: calc(100dvh - 280px); min-height: 320px; overflow: auto; scrollbar-gutter: stable; }
+.institution-list-table { min-width: 980px; }
+.institution-list-table th:nth-child(3), .institution-list-table td:nth-child(3) { min-width: 80px; white-space: nowrap; }
+.institution-list-table th:nth-child(4), .institution-list-table td:nth-child(4) { min-width: 104px; }
+.institution-list-table th:nth-child(5), .institution-list-table td:nth-child(5) { min-width: 200px; }
+.institution-list-table th:nth-child(6), .institution-list-table td:nth-child(6), .institution-list-table th:nth-child(7), .institution-list-table td:nth-child(7) { min-width: 112px; }
+.institution-list-table td:nth-child(8) .button { white-space: nowrap; }
+.institution-list-table thead th { position: sticky; top: 0; z-index: 1; background: #f8fafc; }
+.institution-list-table [data-org] { cursor: pointer; }
+.institution-list-table [data-org]:hover { background: #f8fafc; }
+.institution-list-table [data-org]:focus-visible { outline: 2px solid var(--primary, #1769d2); outline-offset: -2px; }
+.layout-center-tabs { margin: 16px 0; border-bottom: 1px solid var(--border, #e5eaf1); }
+#taskMonitorSummary:empty { display: none; }
+#taskMonitorSummary .obs-monitor-stats { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; }
+#taskMonitorSummary .obs-monitor-stats .stat:nth-child(n+5) { grid-column: span 2; display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-top: -8px; padding: 0 8px; background: transparent; border: 0; box-shadow: none; }
+#taskMonitorSummary .obs-monitor-stats .stat:nth-child(n+5) strong { margin: 0; font-size: 14px; }
+#taskMonitorSummary .obs-monitor-stats .stat:nth-child(n+5) small { margin: 0; }
+.task-monitor-summary { margin: 16px 0; }
+.uic-layout-dialog__body > [data-task-render-root] > .page-title { display: none; }
+.uic-layout-dialog__body > [data-task-render-root] > [data-task-profile] { margin-top: 16px; border: 0; box-shadow: none; }
+.uic-layout-dialog__body .task-editor-table { max-width: 100%; }
+.uic-layout-dialog__body #taskEditorError { margin-bottom: 16px; }
+.user-center-filters { display: grid; grid-template-columns: minmax(200px, 2fr) minmax(144px, 1fr) minmax(144px, 1fr); gap: 16px; }
+.user-center-detail .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; }
+.user-center-detail dt { color: #667085; margin-bottom: 8px; }
+.user-center-detail dd { margin: 0; overflow-wrap: anywhere; }
+.user-center-danger-zone { margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5eaf1; }
+@media (max-width: 760px) {
+  .institution-list-filters, .user-center-filters { grid-template-columns: 1fr; gap: 8px; }
+  .institution-list-scroll { max-height: none; min-height: 240px; }
+  .institution-list-panel .panel-head { align-items: flex-start; flex-direction: column; gap: 16px; }
+  .user-center-detail .detail-grid { grid-template-columns: 1fr; }
+  .layout-center-tabs { width: 100%; flex-wrap: wrap; }
+  #taskMonitorSummary .obs-monitor-stats { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  #taskMonitorSummary .obs-monitor-stats .stat:nth-child(n+5) { grid-column: span 2; }
+}

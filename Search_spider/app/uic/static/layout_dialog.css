@@ -1,0 +1,105 @@
+/* Shared local task/user editors. Colors are inherited from the existing ReconFlow theme. */
+.uic-layout-dialog {
+  box-sizing: border-box;
+  width: min(720px, calc(100vw - 48px));
+  max-width: none;
+  max-height: calc(100vh - 48px);
+  max-height: calc(100dvh - 48px);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 12px;
+  background: var(--surface, #fff);
+  color: #172033;
+  box-shadow: 0 20px 25px rgba(15, 23, 42, .16);
+  font: inherit;
+}
+.uic-layout-dialog[open] { display: flex; flex-direction: column; }
+.uic-layout-dialog--wide { width: min(1200px, calc(100vw - 48px)); }
+.uic-layout-dialog::backdrop { background: rgba(16, 24, 40, .45); }
+.uic-layout-dialog__header {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border-soft, #e9eef5);
+}
+.uic-layout-dialog__header h2 { margin: 0; font-size: 20px; line-height: 1.4; overflow-wrap: anywhere; }
+.uic-layout-dialog__close {
+  flex: 0 0 auto;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+.uic-layout-dialog__close:hover { background: #f8fafc; }
+.uic-layout-dialog__close:active { background: var(--primary-soft, #eaf2fd); }
+.uic-layout-dialog :focus-visible { outline: 2px solid var(--primary, #1769d2); outline-offset: 2px; }
+.uic-layout-dialog__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 24px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+.uic-layout-dialog__footer {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 24px;
+  border-top: 1px solid var(--border-soft, #e9eef5);
+  background: var(--surface, #fff);
+}
+.uic-layout-dialog__footer[hidden] { display: none; }
+.uic-layout-dialog__body .form-actions:last-child,
+.uic-layout-dialog__body .dialog-actions:last-child,
+.uic-layout-dialog__body #taskForm > .button-row:last-child,
+.uic-layout-dialog__body [data-uic-dialog-actions] {
+  position: sticky;
+  bottom: -24px;
+  z-index: 4;
+  margin: 24px -24px -24px;
+  padding: 16px 24px;
+  border-top: 1px solid var(--border-soft, #e9eef5);
+  background: var(--surface, #fff);
+}
+.uic-layout-dialog-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(16, 24, 40, .45);
+}
+.uic-layout-dialog-overlay > .uic-layout-dialog { position: relative; inset: auto; margin: 0; }
+@media (max-width: 760px) {
+  .uic-layout-dialog,
+  .uic-layout-dialog--wide {
+    width: calc(100vw - 16px);
+    max-height: calc(100vh - 16px);
+    max-height: calc(100dvh - 16px);
+    border-radius: 8px;
+  }
+  .uic-layout-dialog__header,
+  .uic-layout-dialog__footer { padding: 16px; }
+  .uic-layout-dialog__body { padding: 16px; }
+  .uic-layout-dialog__body .form-actions:last-child,
+  .uic-layout-dialog__body .dialog-actions:last-child,
+  .uic-layout-dialog__body #taskForm > .button-row:last-child,
+  .uic-layout-dialog__body [data-uic-dialog-actions] { bottom: -16px; margin: 16px -16px -16px; padding: 16px; }
+  .uic-layout-dialog-overlay { padding: 8px; }
+}
+[data-window-handle] { cursor: move; user-select: none; touch-action: none; }
+.uic-window-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-width: 0; }
+.uic-window-heading > :is(h1,h2,h3,h4) { margin: 0; overflow-wrap: anywhere; }
+[data-window-handle] > button.uic-layout-dialog__close { flex-shrink: 0; margin-left: auto; font-size: 23px; line-height: 1; }
